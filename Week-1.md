@@ -24,23 +24,7 @@
 
 ## Dinsdag 05/11/19
 #### Wat heb ik vandaag gedaan?
-- Ik heb gespeeld met data opschonen. Eerst heb ik het geprobeerd met mijn eigen naam: 
-```
-// Eerst de code los opgeschreven
-//let mijnNaam = ("Manouk-Kappe"); 
-//let mijnNaamLos = mijnNaam.split('-');
-//let mijnNaamAanElkaar = mijnNaamLos.join(' ');
-
-//console.log(mijnNaamAanElkaar); 
-
-// Geprobeerd de code in 1 keer te schrijven
-let mijnNaam = ("Manouk-Kappe")
-    .split('-')
-    .join(' ');
-
-console.log(mijnNaam);
-```
-
+- Ik heb gespeeld met data opschonen. 
 #### Wat ging er goed?
 
 #### Wat ging er minder goed?
