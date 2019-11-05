@@ -57,6 +57,7 @@ console.log(schoneString);
 ##### probleem opgelost 'eerste character wel veranderen, de rest niet'
 Door de characters tussen / te zetten die je wilt veranderen en door daar een g achter te zetten verander je het globally. Met gi verander je het globally en is het niet hoofdletter gevoelig.
 Door alles te veranderen doe je: 
-'''
+
+```
 .replace(/-/g, 'niet ingevuld')
-'''
+```
