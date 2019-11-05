@@ -12,6 +12,10 @@
 - Ik heb het artikel gelezen over leesbare code schrijven: https://www.freecodecamp.org/news/the-junior-developers-guide-to-writing-super-clean-and-readable-code-cd2568e08aae/
 - Laurens heeft voor de klas uitgelegd wat functional programming is. Ik denk dat ik het wel begrijp maar zou het nog wel lastig vinden het zelf te schrijven. 
 
+#### Exacte data die ik ga gebruiken
+- ik moet een query schrijven die alle landen ophaalt waar de objecten vandaan komen en die verteld hoeveel objecten er onder dat land vallen. 
+
+
 #### Wat ging er goed?
 - Concept bedenken ging in het begin even moeilijk maar ik vind dat ik wel nu een heel leuk idee heb om uit te werken. 
 
