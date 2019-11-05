@@ -22,3 +22,14 @@ let mijnNaam = ("Manouk-Kappe")
 
 console.log(mijnNaam);
 ```
+
+Toen heb ik data gebruikt uit de survey. 
+##### Note: dat soort data (lange data) laat je in met hoge "quotes" >`
+
+```
+let viezeString = ` (hier stond de hele lijst in maar die laat ik er nu even uit omdat het heel lang is) `
+
+// Ik heb gesplitst op de enter omdat er ook beroepen waren met meerdere woorden zoals lerares aan de hva.
+let stringOpsplitten = viezeString.split('\n');
+
+console.log(stringOpsplitten);
