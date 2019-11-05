@@ -38,6 +38,7 @@ console.log(stringOpsplitten);
 ```
 <br>
 Ik heb nu dit. het lukte me niet om eerst te splitten en daarna te replace en ik had het probleem dat hij elke keer de eerste character wel veranderd maar de rest daarna niet. Ook wil ik deze code korter schrijven want het is nu wel heel lang.
+
 ```
 let viezeString = ` (hier stond de hele lijst in maar die laat ik er nu even uit omdat het heel lang is) `
 
