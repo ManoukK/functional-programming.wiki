@@ -16,6 +16,7 @@ console.log(mijnNaam);
 ```
 <br>
 Toen kwam ik erachter dat mijn code nog korter kon. 
+
 ```
 let mijnNaam = ("Manouk-Kappe")
   .replace('-', ' ');
@@ -24,6 +25,7 @@ console.log(mijnNaam);
 ```
 <br>
 Toen heb ik data gebruikt uit de survey. 
+
 ##### Note: dat soort data (lange data) laat je in met hoge "quotes" >`
 
 ```
