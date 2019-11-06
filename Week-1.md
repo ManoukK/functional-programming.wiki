@@ -25,6 +25,34 @@
 ## Dinsdag 05/11/19
 #### Wat heb ik vandaag gedaan?
 - Ik heb gespeeld met data opschonen. 
+- Ik heb mijn concept gepitcht  en bijgewerkt. 
+- We hebben veel klassikale uitleg gekregen over het opschonen van data, higher order functions en over functional programming. Daarbij konden we voor meer uitleg een aantal filmpjes kijken dus dat wil ik deze dagen ook nog even doen. 
+
+#### Wat ging er goed?
+- Het concept pitchen ging goed. Ik kreeg wat feedback op de interactie. Want ik wilde eerst dat als je op een land klikt dat je dan een top X te zien krijgt van de topstukken uit dat land maar Cindy vertelde dat juist die topstukken vaak al in het museum staan en dat het dus interessanter is om de ondergewaardeerde stukken te tonen. En daar was ik het wel mee eens dus dat neem ik mee. 
+- Data opschonen ging goed. Ik wil alleen nog dat het me lukt om data op te schonen via een function i.p.v losse methods zoals .remove 
+
+#### Wat ging er minder goed?
+- Ik kwam bij de stand-up erachter dat het de bedoeling was dat ik een function zou schrijven om mijn data op te schonen dus dat moet/ga ik morgen doen.
+
+## woensdag 06/11/19
+#### Wat heb ik vandaag gedaan?
+- Ik heb de query die ik nodig heb voor mijn concept. Dankzij Ivo!
+
+```
+# let op: geeft aantal van unieke combinaties van ?landLabel
+SELECT ?landLabel (COUNT(?cho) AS ?choCount) WHERE {
+   ?cho dct:spatial ?plaats .
+
+ # geef het label van het land waar de plaats ligt
+   ?plaats skos:exactMatch/gn:parentCountry ?land .
+   ?land gn:name ?landLabel .
+  
+} GROUP BY ?landLabel
+ORDER BY DESC(?choCount)
+```
+- Ik heb mijn wiki van gister en vandaag ingevuld. 
+
 #### Wat ging er goed?
 
 #### Wat ging er minder goed?
