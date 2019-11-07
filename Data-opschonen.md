@@ -99,3 +99,11 @@ var lijst = `1,65
 //de waardes in een array zijn nu nog strings
 console.log(typeof lijst[0])
 ```
+
+Vervolgens wilde ik alle nummers bij elkaar optellen. Ik probeerde dit: zie voorbeeld hier onder. Alleen dat was niet wat ik wilde. 
+
+```
+//https://developer.mozilla.org/nl/docs/Web/JavaScript/Reference/Global_Objects/Array/map
+
+const lijstOpgeteld = lijst.map(x => x + x);
+```
