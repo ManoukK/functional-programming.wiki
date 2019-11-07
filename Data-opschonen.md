@@ -107,3 +107,22 @@ Vervolgens wilde ik alle nummers bij elkaar optellen. Ik probeerde dit: zie voor
 
 const lijstOpgeteld = lijst.map(x => x + x);
 ```
+Dit werkte niet dus probeerde ik zelf een function te schrijven. Die zag er zo uit: zie voorbeeld hieronder. Wat ik wilde doen was dat als de array meer dan 0 items bevatte, dat het zou lopen door array item 0 op zou tellen bij array item 1. Dit werkte ook niet dus ben ik naar Laurens gegaan. 
+
+```
+lijst[0] = item1;
+lijst[1] = item2;
+var newLijst = lijst;
+
+lijst.map({
+  if (newLijst.length > 0) {
+    let antwoord = item1 + item2;
+    console.log(antwoord);
+    return antwoord;
+  } 
+  else if () {
+  console.log(newLijst);
+  return newLijst;
+  }
+})
+```
