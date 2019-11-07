@@ -61,3 +61,41 @@ Door alles te veranderen doe je:
 ```
 .replace(/-/g, 'niet ingevuld')
 ```
+
+## Opnieuw begonnen met een andere lijst
+Ik had een lijst met prijzen die ik op mijn favoriete lijstje had gezet. Ik wilde weten hoe duur het was als ik alles wilde kopen en toen dacht ik "Hey! Dat zijn we nu aan het leren" Dus heb ik voor deze lijst data gekozen. 
+
+Eerst had ik de lijst gesplit door .split te gebruiken. Toen wilde ik alle komma's veranderen naar punten omdat ik dacht dat ik dan numbers kreeg in plaats van strings(dit moest voor .split gebeuren, waarom weet ik nog niet). Toen ik in de console typeof deed kreeg ik alsnog string terug als resultaat. Via .map heb ik van alle strings een number gemaakt. 
+
+```
+var lijst = `1,65
+2,25
+1,35
+1,95
+1,49
+1,65
+2,99
+1,95
+1,95
+1,35
+2,75
+1,45
+1,85
+2,95
+2,49
+2,49
+2,95`
+
+//vervangt de komma's naar punten 
+.replace(/,/g, '.')
+
+//het is nu nog 1 lange string en nu zeg ik dat bij elke enter het moet splitten in meerdere strings
+.split('\n')
+
+//de items in de array waren eerst strings maar ik wil het in nummers
+//note: als het goed is kan dit ook met parseInt
+.map(Number)
+
+//de waardes in een array zijn nu nog strings
+console.log(typeof lijst[0])
+```
