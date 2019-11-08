@@ -126,3 +126,77 @@ lijst.map({
   }
 })
 ```
+
+Laurens liet mij de code zien die ik moest gebruiken. Ik begreep nog niet helemaal hoe het werkte dus ben ik een filmpje gaan kijken die uitlegde hoe forEach werkt. Nu snap ik het veel beter! Filmpje: https://www.youtube.com/watch?v=Au7JCqkVq9M
+```
+//code van Laurens
+//hoe kom ik aan item? ik pak de array en dan zeg ik voor elke... en die geef ik een naam dus nu item. 
+
+var totaal = 0
+
+lijst.forEach(item => {
+  totaal = totaal + item
+  console.log(totaal);
+})
+```
+
+Voordat Laurens dit had geschreven had ik al eens forEach gebruikt. Zonder resultaat. Het probleem hier is, is dat ik geen 0 loop en zeg ik met de += teken eigenlijk dit newEntry = newEntry + entry; en dat hoeft niet want ik zeg daarboven al dat newEntry, entry is.  
+
+```
+//https://stackoverflow.com/questions/9329446/for-each-over-an-array-in-javascript
+
+lijst.forEach (function(entry){
+  let newEntry = entry;
+  newEntry += entry;
+  console.log(newEntry);
+  
+})
+```
+
+Het werkt dus als een for loop alleen dan makkelijker geschreven! En in de console krijg ik uiteindelijk ook het resultaat wat ik zou willen. Laurens vertelde ook over reduce en dat dat ook een goede (veel snellere) oplossing zou zijn dus dat wilde ik ook nog proberen.  
+
+```
+var lijst = `1,65
+2,25
+1,35
+1,95
+1,49
+1,65
+2,99
+1,95
+1,95
+1,35
+2,75
+1,45
+1,85
+2,95
+2,49
+2,49
+2,95`
+//vervangt de komma's naar punten 
+.replace(/,/g, '.')
+
+//het is nu nog 1 lange string en nu zeg ik dat bij elke enter het moet splitten in meerdere strings
+.split('\n')
+
+//de items in de array waren eerst strings maar ik wil het in nummers
+//note: als het goed is kan dit ook met parseInt
+.map(function(getal){
+  return Number(getal)
+})
+
+.reduce(function(accumulator, currentValue, currentIndex, array) {
+  return accumulator + currentValue;
+});
+```
+Het is me gelukt om .reduce te gebruiken. Ik begrijp de code niet en zal het ook niet nu gebruiken maar het werkt wel. En ik krijg terug wat ik terug wil krijgen. Het is ook weer wat korter dan wat ik eerder heb geschreven. Nadat ik een filmpje van Wes Bos (https://www.youtube.com/watch?v=SadWPo2KZWg) had gekeken heb ik voor mezelf een duidelijkere reduce code geschreven. Het is voor mij nog niet helemaal duidelijk en het blijft een beetje magie maar het is nu wel leesbaarder wat het ietsje makkelijker maakt. 
+
+```
+// met reduce loopt hij door de array heen en geeft het 1 waarde terug. ForEach laat nog alle stappen zien in de console. 
+.reduce(function(accumulator, currentValue, currentIndex, array) {
+  return accumulator + currentValue;
+});
+
+// hier heb ik via het filmpje van Wes Bos een makkelijkere reduce geschreven. Dit maakt het iets duidelijker, ik begrijp het nog niet helemaal maar het is wel beter geschreven. 
+.reduce((totaal, prijs) => totaal + prijs)
+```
