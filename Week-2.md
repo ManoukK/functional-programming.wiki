@@ -8,7 +8,9 @@
 ## maandag 11/11/19
 #### Wat heb ik vandaag gedaan?
 - Ik heb gewerkt in svg. We moesten in een kwartiertje ongeveer iets maken en ik heb dit gemaakt:
+
 ![Schermafbeelding 2019-11-11 om 14 47 44](https://user-images.githubusercontent.com/45541885/68592073-861ceb80-0492-11ea-99ce-26fdcd9caa7e.png)
+
 en dit is mijn code ervan:
 ```
 <svg>
