@@ -67,6 +67,8 @@ ORDER BY DESC(?choCount)
 - Ik heb eigenlijk de hele dag data opgeschoond. Gister avond wilde ik veel kleine dingen kopen bij een webshop toen ik uit wilde rekenen hoe duur het zou zijn dacht ik eraan om de lijst met items en prijzen in javascript te zetten, die op te schonen en uit te rekenen hoe veel het zou kosten. Daar was ik vandaag de hele dag dus mee bezig. 
 
 #### Wat ging er goed?
-- Data opschonen ging goed. Ik kon veel hulp vinden op het internet. Ik zocht vooral op hoe alles werkt die ik gebruik. Zoals .replace, .split, ect. Ik had ook veel aan een powerpoint die 
+- Data opschonen ging goed. Ik kon veel hulp vinden op het internet. Ik zocht vooral op hoe alles werkt die ik gebruik. Zoals .replace, .split, ect. Ik had ook veel aan een powerpoint die allerlei mogelijkheden liet zien. Het is gemaakt door CMD alleen kan de powerpoint niet meer vinden :(
 
 #### Wat ging er minder goed?
+- Beetje stom maar ik heb de meeste linkjes niet meer opgeslagen die ik heb gebruikt vandaan. Sommige staan wel in mijn wiki bij data opschonen. Daar laat ik sowieso ook het hele proces zien. 
+- Ik wilde uiteindelijk dus alle kleine prijzen uitrekenen tot 1 groot bedrag. 
