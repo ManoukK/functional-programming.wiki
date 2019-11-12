@@ -71,4 +71,16 @@ ORDER BY DESC(?choCount)
 
 #### Wat ging er minder goed?
 - Beetje stom maar ik heb de meeste linkjes niet meer opgeslagen die ik heb gebruikt vandaan. Sommige staan wel in mijn wiki bij data opschonen. Daar laat ik sowieso ook het hele proces zien. 
-- Ik wilde uiteindelijk dus alle kleine prijzen uitrekenen tot 1 groot bedrag. 
+- Ik wilde uiteindelijk dus alle kleine prijzen uitrekenen tot 1 groot bedrag. En ik wist steeds niet hoe. Ik had een aantal dingen geprobeerd (zie mijn data opschoon wiki) maar ik gebruikte elke keer .map. Toen ik met deze vraag naar Laurens ging legde hij uit wat ik nodig had en toen lukte het wel. Ik moest i.p.v .map, .forEach gebruiken. Ik heb ook gelijk geleerd over .reduce!
+
+## vrijdag 08/11/19
+#### Wat heb ik vandaag gedaan?
+- Ik had vandaag een voorgangs gesprekje met Danny en het ging goed alleen voor het opschonen van mijn data moet ik nog even kijken hoe ik csv bestanden inlaad in javascript zodat ik de prijzen niet in javascript maar in excel kan aanpassen. 
+- Hoe je csv bestanden inlaad heb ik dus ook uitgezocht. Dit vond ik nog best moeilijk omdat je allerlei dingen moest downloaden terwijl ik dacht dat het wel sneller kon dan dat. Uiteindelijk heb ik een node gemaakt en is het me gelukt om de lijst met prijzen op te vragen in node en kan ik ook gelijk met .push nieuwe prijzen toevoegen. Het is mij alleen nog niet gelukt om dit in de console te doen. 
+- Ik heb even kort mijn concept beschreven in mijn wiki. Dit kan nog veranderen als ik met d3 ga werken. 
+
+#### Wat ging er goed?
+- Het is mij gelukt om csv in te laden. Dit vond ik nog best moeilijk omdat je allerlei dingen moest downloaden terwijl ik dacht dat het wel sneller kon dan dat. Uiteindelijk heb ik een node gemaakt en is het me gelukt om de lijst met prijzen op te vragen in node en kan ik ook gelijk met .push nieuwe prijzen toevoegen. Het is mij alleen nog niet gelukt om dit in de console te doen. 
+
+#### Wat ging er minder goed?
+- Ik moet nog kijken hoe ik de lijst (die ik nu in node heb) in de console kan krijgen. 
