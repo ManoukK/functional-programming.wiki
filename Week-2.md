@@ -42,7 +42,12 @@ en dit is mijn code ervan:
     
 </svg>
 ```
+- We hadden een hoorcollege van de dataweek dus in de ochtend heb ik niet aan code gezeten.
+- Laurens gaf een college over wat je allemaal kan doen met d3. Dat was wel handig maar vond wel lastig te begrijpen maar dat komt wel als ik zelf ermee ga werken.
+- Ik heb nog een film(pje) gekeken over d3 en dit maakt het wel heel duidelijk wat je kan doen met d3 https://www.youtube.com/watch?v=IyIAR65G-GQ&list=PL9yYRbwpkykvOXrZumtZWbuaXWHvjD8gi&index=12
 
 #### Wat ging er goed?
+- Met svg spelen vond ik heel leuk! Alleen de lines in svg vind ik nog lastig te begrijpen. 
 
 #### Wat ging er minder goed?
+- Alles ging wel goed. 
