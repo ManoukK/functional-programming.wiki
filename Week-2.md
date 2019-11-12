@@ -51,3 +51,14 @@ en dit is mijn code ervan:
 
 #### Wat ging er minder goed?
 - Alles ging wel goed. 
+
+## dinsdag 12/11/19
+#### Wat heb ik vandaag gedaan?
+- Ik heb een d3 template gezocht voor mijn idee. Ik had al snel deze gevonden: http://bl.ocks.org/ganeshv/2b852863d91ee21ddf71 ik vind deze wel heel fijn omdat zijn cvs bestand heel erg lijkt op dat van hem of haar. Ook zit er gelijk al een hover in wat ik ook wilde en de legenda vind ik ook heel handig. 
+
+#### Wat ging er goed?
+- Het zoeken naar een d3 voorbeeld ging snel en goed. Het was even prutsen om hem aan de praat te krijgen maar het is uiteindelijk gelukt. Zoals je in de link hierboven ziet zit alles (css en js) in html. Dat wilde ik nu al los breken omdat ik bang was dat het alleen maar moeilijker word hoe meer je erin werkt. Na het losbreken deed d3 het nog steeds! Gelukkig! Toen heb ik mijn eigen cvs (gedownload van sparql) ingeladen en het werkt ongeveer!
+
+#### Wat ging er minder goed?
+- Ik begreep heel lang niet waarom mijn cvs niet zichtbaar was op de kaart. Ik heb het probleem even opgeschreven en door de code gelezen en toen kwam ik er achter dat ik mijn benaming in mijn cvs natuurlijk anders is dan het voorbeeld. Dus toen ik mijn eigen benaming erin heb gezet werkte het. 
+- Ik moet uiteindelijk via de sparql data ophalen en niet via cvs maar dat wil ik later nog toepassen. 
