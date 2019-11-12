@@ -51,8 +51,22 @@ SELECT ?landLabel (COUNT(?cho) AS ?choCount) WHERE {
 } GROUP BY ?landLabel
 ORDER BY DESC(?choCount)
 ```
-- Ik heb mijn wiki van gister en vandaag ingevuld. 
+- Ik heb mijn wiki van gister en vandaag geschreven dus die is up to date.
+- Ik ben samen met Kim naar het museum gegaan. Het was groter dan we dachten en ze hadden hele mooie collecties. Het was leuk om te zien hoe het hier in Leiden eruit ziet.
+- Ik ben begonnen aan het opschonen van data. Eerst ben ik met mijn eigen naam aan de slag gegaan en dat ging goed. Toen heb ik het toegepast aan een lijst uit de data set.  
 
 #### Wat ging er goed?
+- Het opschonen ging goed. Ik begreep wat ik deed en vond het ook leuk om te doen. Als iets niet lukte of ik begreep het niet dan probeerde ik het eerst met mijn eigen naam zodat ik beter zag wat er gebeurde. Dat werkte goed.
+- Ik ben blij dat ik nu al een query heb die ik nodig heb. Ik had dit ook getest in sparql, wat ik als resultaat krijg en ik was verbaasd dat er veel landen zijn die maar 1 object hebben. Indonesië heeft de meeste objecten en ook veel meer dan de tweede in de lijst. Ik moet nog even nadenken hoe ik dan ga weer
+
+#### Wat ging er minder goed?
+- Ik had vandaag niet ontzettend veel motivatie om veel te doen. Dat vond ik wel vervelend.
+
+## donderdag 07/11/19
+#### Wat heb ik vandaag gedaan?
+- Ik heb eigenlijk de hele dag data opgeschoond. Gister avond wilde ik veel kleine dingen kopen bij een webshop toen ik uit wilde rekenen hoe duur het zou zijn dacht ik eraan om de lijst met items en prijzen in javascript te zetten, die op te schonen en uit te rekenen hoe veel het zou kosten. Daar was ik vandaag de hele dag dus mee bezig. 
+
+#### Wat ging er goed?
+- Data opschonen ging goed. Ik kon veel hulp vinden op het internet. Ik zocht vooral op hoe alles werkt die ik gebruik. Zoals .replace, .split, ect. Ik had ook veel aan een powerpoint die 
 
 #### Wat ging er minder goed?
