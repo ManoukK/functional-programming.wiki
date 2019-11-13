@@ -63,3 +63,15 @@ en dit is mijn code ervan:
 - Ik begreep heel lang niet waarom mijn cvs niet zichtbaar was op de kaart. Ik heb het probleem even opgeschreven en door de code gelezen en toen kwam ik er achter dat ik mijn benaming in mijn cvs natuurlijk anders is dan het voorbeeld. Dus toen ik mijn eigen benaming erin heb gezet werkte het. 
 - Ik moet uiteindelijk via de sparql data ophalen en niet via cvs maar dat wil ik later nog toepassen. 
 - Hoe de kleuren range in elkaar zit in mijn code is nog een beetje vaag en dat wil ik nog zeker wel aanpassen. Ik denk dat het antwoord hier in zit maar daar ga ik morgen weer naar kijken. https://stackoverflow.com/questions/41848677/how-to-make-a-color-scale-in-d3-js-to-use-in-fill-attribute 
+
+## woensdag 13/11/19
+#### Wat heb ik vandaag gedaan?
+- Ik heb in plaats van csv een query ingeladen. Dit is gelukt dankzij Robert en Laurens. 
+- Nadat ik de query in heb geladen kreeg ik andere errors, die heb ik gefixt. 
+- Roy en ik hebben elkaar feedback gegeven. Ik vond dat ik goede feedback kreeg waar ik ook wat mee kan! Het meeste wist ik ook wel omdat ik nog een beetje erg achterloop maar toch fijn om het van een ander te horen. 
+
+#### Wat ging er goed?
+- Ik ben eindelijk van csv afgestapt. 
+
+#### Wat ging er minder goed?
+- Een query inladen ging heel moeilijk. Ik begreep gewoon echt niet hoe dat werkte. Na veel proberen, code kijken, vragen en testen is het eindelijk gelukt en ik snap nu ook eindelijk hoe dat nu moet. Ik vond het heel lastig om voor me te zien hoe het zou moeten werken. Ik heb hier wel bijna de hele dag aan gezeten
