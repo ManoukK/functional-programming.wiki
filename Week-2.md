@@ -74,4 +74,12 @@ en dit is mijn code ervan:
 - Ik ben eindelijk van csv afgestapt. 
 
 #### Wat ging er minder goed?
-- Een query inladen ging heel moeilijk. Ik begreep gewoon echt niet hoe dat werkte. Na veel proberen, code kijken, vragen en testen is het eindelijk gelukt en ik snap nu ook eindelijk hoe dat nu moet. Ik vond het heel lastig om voor me te zien hoe het zou moeten werken. Ik heb hier wel bijna de hele dag aan gezeten
+- Een query inladen ging heel moeilijk. Ik begreep gewoon echt niet hoe dat werkte. Na veel proberen, code kijken, vragen en testen is het eindelijk gelukt en ik snap nu ook eindelijk hoe dat nu moet. Ik vond het heel lastig om voor me te zien hoe het zou moeten werken. Ik heb hier wel bijna de hele dag aan gezeten.
+
+## dag 00/11/19
+#### Wat heb ik vandaag gedaan?
+- higher order functions: https://medium.com/@js_tut/higher-order-functions-in-javascript-732dc7a1952d
+
+#### Wat ging er goed?
+
+#### Wat ging er minder goed?
