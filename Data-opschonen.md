@@ -1,3 +1,4 @@
+# Testen met eigen naam
 Eerst heb ik het geprobeerd met mijn eigen naam: 
 ```
 // Eerst de code los opgeschreven
@@ -23,7 +24,7 @@ let mijnNaam = ("Manouk-Kappe")
 
 console.log(mijnNaam);
 ```
-<br>
+# Data uit de vragenlijst van school
 Toen heb ik data gebruikt uit de survey. 
 
 ##### Note: dat soort data (lange data) laat je in met hoge "quotes" >`
@@ -62,7 +63,7 @@ Door alles te veranderen doe je:
 .replace(/-/g, 'niet ingevuld')
 ```
 
-## Opnieuw begonnen met een andere lijst
+# Opnieuw begonnen met een persoonlijke prijzenlijst
 Ik had een lijst met prijzen die ik op mijn favoriete lijstje had gezet. Ik wilde weten hoe duur het was als ik alles wilde kopen en toen dacht ik "Hey! Dat zijn we nu aan het leren" Dus heb ik voor deze lijst data gekozen. 
 
 Eerst had ik de lijst gesplit door .split te gebruiken. Toen wilde ik alle komma's veranderen naar punten omdat ik dacht dat ik dan numbers kreeg in plaats van strings(dit moest voor .split gebeuren, waarom weet ik nog niet). Toen ik in de console typeof deed kreeg ik alsnog string terug als resultaat. Via .map heb ik van alle strings een number gemaakt. 
@@ -256,8 +257,6 @@ prijzenLijst.forEach(prijs => {
     divContainer.appendChild(pElement);
 })
 
-
-
 //console.log(lijst)
 console.log(totaalPrijs);
 console.log(typeof prijzenLijst[0])
@@ -265,3 +264,33 @@ console.log(prijzenLijst.length)
 // lijst.length.getElementsByTagName("h1");
 
 ```
+
+# CSV inladen ipv de hele lijst meegeven in javascript
+Na aanleiding van het gesprek met Danny op vrijdag gaf hij mij de tip om er voor te zorgen dat je csv's kan inladen in plaats van de lijst met data. Zo kan je het beter updaten. Om dit "voor elkaar te krijgen" heb ik een youtube filmpje (bron in de code) gekeken en stap voor stap mee getypt en alles geïnstalleerd wat hij ook deed. Helaas is het niet gelukt. Ik had een node aangemaakt en in de node krijg ik wel de array terug te zien alleen in de console niet. Het pushen die ik heb gebruikt om te testen of ik nieuwe items erin kon zetten werkt ook in node.
+
+Na een tijdje met d3 gewerkt te hebben merk ik dat d3 hiervoor echt ideaal was. Ik had verwacht dat je vrij makkelijk csv's in javascript kon inladen maar dit is nog wel lastig. Dit is wat mij tot nu toe is gelukt: 
+```
+//filmpje die ik heb gevolgt om dit te doen: https://www.youtube.com/watch?v=hMwKfkaCdJU
+
+const CSVToJSON = require('csvtojson');
+const FileSystem = require('fs');
+
+CSVToJSON().fromFile("prijzenLijstVoorDataOpschonen.csv").then(source => {
+    source.push({
+        'Titel': "Dit is een test",
+        'Link': "www.test.nl",
+        'Prijs': "100.00",
+    });
+    source.push({
+        'Titel': "coole ketting",
+        'Link': "www.bol.com",
+        'Prijs': "19.95",
+    });
+    console.log(source);
+});
+```
+### Wat het probleem kan zijn
+- Ik return niks. 
+
+# Query data opschonen
+voor mijn query hoefde ik niet tot nauwelijks op te schonen. Onder data in mijn readme kan je lezen wat ik heb gedaan met de data uit de database: https://github.com/ManoukK/functional-programming/blob/master/README.md
