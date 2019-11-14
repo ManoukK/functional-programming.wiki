@@ -20,3 +20,8 @@ zelf heb ik onder andere gebruik gemaakt van .forEach, .map en .reduce. .reduce 
 .map heb ik gebruikt omdat ik soms een array terug wilde hebben met het resultaat en .forEach heb ik gebruikt als ik dus geen array terug wilde hebben. Dit wilde ik bijvoorbeeld in mijn opdracht op data op te schonen. Daar heb ik .forEach gebruikt om zo door mijn array heen te loopen en aan te geven dat ik elke keer de prijzen bij elkaar op wilde tellen. 
 
 Ik vind higher order functions heel handig alleen het gevaarlijke voor mij is dat ik niet weet/begrijp wat er dan under the hood gebeurd. Dit is wel ontzettend handig om te weten als ik het wil gebruiken. Ik weet er nu een paar higher order functions maar ik moet wel onthouden dat als ik ze gebruik dat ik dan wel even moet opzoeken wat ze precies doen. (Dit is trouwens met alles handig). Higher order functions vind ik wel heel fijn lezen. De code blijft over het algemeen overzichtelijk en ik begrijp wat er gebeurd. 
+
+##### Linkjes die mij hebben geholpen bij het begrijpen:
+- https://dev.to/damcosset/higher-order-functions-in-javascript-4j8b
+- https://medium.com/@js_tut/higher-order-functions-in-javascript-732dc7a1952d
+- NDM maar dan de specifieke higher order function methods
