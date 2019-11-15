@@ -91,3 +91,12 @@ en dit is mijn code ervan:
 
 #### Wat ging er minder goed?
 - Bugs fixen ging heel moeilijk. Eerst dacht ik dat ik van mijn array 2 losse arrays moest maken. Toen ik dacht had gedaan bleek dat niet de oplossing en dat vond ik ook wel logisch want de landen en de counts moeten natuurlijk verbonden zijn. Toen had ik geprobeerd mijn array te verwerken in de code. Dus verwijzen naar mijn array ipv de var defaults die word gebruikt. Al snel kwam ik erachter dat dat niet werkte. De defaults moest heel nauw samenwerken met mijn array. Ik keek naar de basis code om te kijken wat er precies gebeurde en de csv array die je er in kan zetten word door gestuurd naar de defaults. Dus moest ik dat ook doen met mijn array. Ik had toen mijn array in de defaults gezet, eroverheen gemapt/geloopt en er een nieuwe array uit gehaald. Dit is tot nu toe de oplossing. Een deel van mijn code werkt nu alleen loopt het ergens vast, wat mijn volgende probleem is. 
+
+## vrijdag 15/11/19
+#### Wat heb ik vandaag gedaan?
+-  Het is mij gelukt om en de counts in de popup te zien en de kleuren te tonen. 
+
+#### Wat ging er goed?
+- Aan het begin toen ik in D3 werkte had ik alle ["_id"] code vervangen voor [field] want uit mijn field kwamen de counts. Niet wetende dat ik dat ook tussen haakjes moest zetten. Vandaag ging ik nog even kritisch kijken waar de fout vandaan kwam en toen ik in de console keek en keek naar de oorspronkelijke code kwam ik op het idee om te testen of het werkte als ik alles in haakjes zou zetten en ja dat werkt! 
+
+#### Wat ging er minder goed?
