@@ -100,3 +100,7 @@ en dit is mijn code ervan:
 - Aan het begin toen ik in D3 werkte had ik alle ["_id"] code vervangen voor [field] want uit mijn field kwamen de counts. Niet wetende dat ik dat ook tussen haakjes moest zetten. Vandaag ging ik nog even kritisch kijken waar de fout vandaan kwam en toen ik in de console keek en keek naar de oorspronkelijke code kwam ik op het idee om te testen of het werkte als ik alles in haakjes zou zetten en ja dat werkt! 
 
 #### Wat ging er minder goed?
+- code opschonen en consistenter, alleen maar var gebruiken en eigen en betere namen geven
+- d3 makkelijker voorbeeld vinden, 
+- nog beter begrijpen wat er gebeurd,
+- d3 beschrijven wat ik heb geleerd ect. 
