@@ -76,10 +76,18 @@ en dit is mijn code ervan:
 #### Wat ging er minder goed?
 - Een query inladen ging heel moeilijk. Ik begreep gewoon echt niet hoe dat werkte. Na veel proberen, code kijken, vragen en testen is het eindelijk gelukt en ik snap nu ook eindelijk hoe dat nu moet. Ik vond het heel lastig om voor me te zien hoe het zou moeten werken. Ik heb hier wel bijna de hele dag aan gezeten.
 
-## dag 00/11/19
+## donderdag 14/11/19
 #### Wat heb ik vandaag gedaan?
-- higher order functions: https://medium.com/@js_tut/higher-order-functions-in-javascript-732dc7a1952d
+- Ik heb me weer even ingelezen over higher order functions en heb dit gelijk aangevuld in mijn wiki. De linkjes die ik heb gelezen staan daar in. 
+- Ik heb mijn readme aangevuld. Ik kreeg feedback van Robert en Roy en deze heb ik toegepast. 
+- Ik ben door mijn issues heen gegaan en heb die verwerkt, erop gereageerd en gesloten. 
+- Ik had de hele dag bugs in mijn code. Die probeerde ik te fixen alleen dat is helaas niet gelukt. 
+- Ik heb mijn concept gepresenteerd aan Richard.
 
 #### Wat ging er goed?
+- Mijn readme en issues zijn nu af en weg. En mijn wiki is bijna af (van 14/10 schrijf ik vrijdag ochtend)
+- Ik ben ietsje verder gekomen in mijn code alleen het doet nog niet wat ik wil. 
+- Mijn concept presentatie ging goed! Volgens mij was Richard wel enthousiast dus dat is fijn!
 
 #### Wat ging er minder goed?
+- Bugs fixen ging heel moeilijk. Eerst dacht ik dat ik van mijn array 2 losse arrays moest maken. Toen ik dacht had gedaan bleek dat niet de oplossing en dat vond ik ook wel logisch want de landen en de counts moeten natuurlijk verbonden zijn. Toen had ik geprobeerd mijn array te verwerken in de code. Dus verwijzen naar mijn array ipv de var defaults die word gebruikt. Al snel kwam ik erachter dat dat niet werkte. De defaults moest heel nauw samenwerken met mijn array. Ik keek naar de basis code om te kijken wat er precies gebeurde en de csv array die je er in kan zetten word door gestuurd naar de defaults. Dus moest ik dat ook doen met mijn array. Ik had toen mijn array in de defaults gezet, eroverheen gemapt/geloopt en er een nieuwe array uit gehaald. Dit is tot nu toe de oplossing. Een deel van mijn code werkt nu alleen loopt het ergens vast, wat mijn volgende probleem is. 
